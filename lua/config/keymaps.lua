@@ -66,6 +66,14 @@ vim.api.nvim_create_user_command("ToggleAutoformat", function()
   require("craftzdog.lsp").toggleAutoformat()
 end, {})
 
+-- Emacs風カーソル移動
+vim.keymap.set("i", "<C-e>", "<End>",  { desc = "Insert End" })
+vim.keymap.set("i", "<C-a>", "<Home>", { desc = "Insert Home" })
+vim.keymap.set("i", "<C-b>", "<Left>", { desc = "Insert Left" })
+vim.keymap.set("i", "<C-f>", "<Right>",{ desc = "Insert Right" })
+vim.keymap.set("n", "<F14>", "<C-r>", {desc = "Redo"})
+vim.keymap.set("n", "<S-F2>", "<C-r>", { desc = "Redo (alt)" })
+
 --keymap.set("n", "<C-j>", function()
 --  vim.diagnostic.goto_next()
 --end, opts)
@@ -92,3 +100,5 @@ vim.keymap.set("n", "<leader>yr", function()
   vim.fn.setreg("+", rel)
   vim.notify("Copied relative path: " .. rel)
 end, { desc = "Copy relative file path to clipboard" })
+
+
