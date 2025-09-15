@@ -1,0 +1,12 @@
+{
+	"JUnit testMethod": {
+		"prefix": "ttest",
+		"body": [
+			"@Test",
+			"public void test${1:MethodName}() {",
+			"  ${0:}",
+			"}"
+		],
+		"description": "JUnit testMethod"
+	}
+}
